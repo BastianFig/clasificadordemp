@@ -1,0 +1,80 @@
+PROMPT UTILIZADO:
+================================================================================
+Analiza esta licitación y determina si pertenece al rubro de CONSTRUCCIÓN.
+
+Licitación: [TÍTULO DE LA LICITACIÓN]
+
+Responde ÚNICAMENTE en formato JSON con esta estructura exacta:
+{
+  "es_construccion": true/false,
+  "confianza": 85,
+  "motivo": "Breve justificación de la decisión"
+}
+
+Considera construcción: obras civiles, edificación, infraestructura, remodelación, mantención de inmuebles, proyectos arquitectónicos, etc.
+
+================================================================================
+
+TOP 5 LICITACIONES DE CONSTRUCCIÓN
+================================================================================
+
+#1 - Sum. material pétreo Comuna de Quilleco.
+================================================================================
+Código:      1000-27-LE25
+Monto:       No especificado
+Organismo:   No especificado
+Región:      No especificada
+Confianza:   100%
+Motivo:      La licitación se refiere a la compra de material pétreo, que es un componente común en la construcción de obras civiles y edificaciones.
+Cierre:      2025-11-03T15:30:00
+
+================================================================================
+
+#2 - Serv. de remodelación y construcción de baños
+================================================================================
+Código:      1000813-29-LE25
+Monto:       No especificado
+Organismo:   No especificado
+Región:      No especificada
+Confianza:   100%
+Motivo:      La licitación se refiere a la remodelación y construcción de baños, lo que se considera dentro del rubro de la construcción.
+Cierre:      2025-10-28T15:00:00
+
+================================================================================
+
+#3 - Servicio de Reposición e Instalación de ventanas
+================================================================================
+Código:      1001-35-LE25
+Monto:       No especificado
+Organismo:   No especificado
+Región:      No especificada
+Confianza:   100%
+Motivo:      La licitación se refiere a la instalación de ventanas, lo que implica trabajos de reparación y mejoramiento de un inmueble, lo que se considera dentro del rubro de la construcción.
+Cierre:      2025-10-27T15:00:00
+
+================================================================================
+
+#4 - Desarrollo y mantenimiento de sistema infraestruct
+================================================================================
+Código:      1002584-13-LP25
+Monto:       No especificado
+Organismo:   No especificado
+Región:      No especificada
+Confianza:   100%
+Motivo:      La licitación se refiere al desarrollo y mantenimiento de sistema infraestruct, lo que sugiere la construcción o mejora de infraestructuras, lo que se considera dentro del rubro de construcción.
+Cierre:      2025-11-10T16:00:00
+
+================================================================================
+
+#5 - CONSTRUCCIÓN DE ESTACIÓN METEOROLÓGICA EN ALTA MON
+================================================================================
+Código:      1019-133-LP25
+Monto:       No especificado
+Organismo:   No especificado
+Región:      No especificada
+Confianza:   100%
+Motivo:      La licitación se refiere a la construcción de una estación meteorológica, lo que implica obras civiles y edificación, por lo que se considera dentro del rubro de CONSTRUCCIÓN.
+Cierre:      2025-11-03T15:12:00
+
+================================================================================
+
